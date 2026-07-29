@@ -10,10 +10,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500;700;900&family=Assistant:wght@200;300;400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0d1322;
-  --bg2:#0a0f1b;
-  --ink:#e9ecf4;
-  --dim:#98a0b4;
+  --bg:#1c2540;
+  --bg2:#171f36;
+  --ink:#eef1f7;
+  --dim:#a9b1c6;
   --sand:#d8b98a;
   --sand2:#f0dcb4;
   --line:rgba(216,185,138,.22);
@@ -37,7 +37,7 @@ img{max-width:100%;display:block}
 /* ---------- nav ---------- */
 nav{position:fixed;top:0;right:0;left:0;z-index:60;display:flex;align-items:baseline;justify-content:space-between;
   padding:20px 4vw 16px;transition:background .3s, box-shadow .3s}
-nav.scrolled{background:rgba(10,15,27,.92);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+nav.scrolled{background:rgba(23,31,54,.92);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
 .brand{display:flex;align-items:center;gap:12px}
 .brand img{height:36px}
 .brand .nm{font-family:'Frank Ruhl Libre',serif;font-weight:700;font-size:1.2rem;color:var(--ink)}
@@ -49,8 +49,8 @@ nav ul a:hover{color:var(--sand2)}
 
 /* ---------- hero ---------- */
 header{position:relative;min-height:100svh;display:flex;align-items:flex-end}
-.hero-img{position:absolute;inset:0;background:url('img/icm-2.jpg') center 28%/cover;filter:brightness(.62) saturate(.9)}
-.hero-fade{position:absolute;inset:0;background:linear-gradient(200deg, rgba(13,19,34,.1) 30%, rgba(13,19,34,.88) 78%, var(--bg) 100%)}
+.hero-img{position:absolute;inset:0;background:url('img/icm-2.jpg') center 28%/cover;filter:brightness(.74) saturate(.9)}
+.hero-fade{position:absolute;inset:0;background:linear-gradient(200deg, rgba(28,37,64,.08) 30%, rgba(28,37,64,.85) 78%, var(--bg) 100%)}
 .hero-in{position:relative;z-index:2;width:100%;max-width:1240px;margin:0 auto;padding:0 4vw 9vh}
 .hero-in .k{display:block;margin-bottom:14px}
 h1{font-size:clamp(3rem,9vw,7rem);font-weight:900;line-height:1.02;color:#fff;letter-spacing:-.01em;max-width:14ch}
@@ -72,9 +72,9 @@ h1{font-size:clamp(3rem,9vw,7rem);font-weight:900;line-height:1.02;color:#fff;le
 .intro{max-width:1240px;margin:0 auto;padding:110px 4vw 30px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:60px;align-items:start}
 @media(max-width:860px){.intro{grid-template-columns:1fr;gap:30px}}
 .intro h2{font-size:clamp(1.9rem,4.2vw,3.1rem);font-weight:700;line-height:1.25;color:var(--sand2)}
-.intro .col p{margin-bottom:18px;color:#c6ccdb}
+.intro .col p{margin-bottom:18px;color:#d3d9e6}
 .intro .col b{color:var(--ink);font-weight:600}
-.goalline{display:flex;gap:14px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line);font-size:.98rem;color:#c6ccdb}
+.goalline{display:flex;gap:14px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line);font-size:.98rem;color:#d3d9e6}
 .goalline i{font-style:normal;font-family:'Frank Ruhl Libre';color:var(--sand);font-size:.85rem;min-width:2.2em}
 .factline{max-width:1240px;margin:40px auto 0;padding:0 4vw 90px;display:flex;flex-wrap:wrap;gap:0}
 .fact{flex:1 1 200px;padding:22px 26px;border-inline-start:1px solid var(--line)}
@@ -96,7 +96,7 @@ h1{font-size:clamp(3rem,9vw,7rem);font-weight:900;line-height:1.02;color:#fff;le
 .proj .no{font-family:'Frank Ruhl Libre';font-size:.9rem;color:var(--sand);letter-spacing:.3em;margin-bottom:14px}
 .proj h3{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:700;color:var(--sand2);line-height:1.25;margin-bottom:8px}
 .proj .en{font-size:.8rem;letter-spacing:.26em;color:var(--dim);text-transform:uppercase;margin-bottom:18px}
-.proj p{color:#c6ccdb;max-width:52ch}
+.proj p{color:#d3d9e6;max-width:52ch}
 .proj .tlink{margin-top:26px;align-self:flex-start}
 
 .invite{max-width:1240px;margin:0 auto;padding:70px 4vw 110px;text-align:center}
@@ -106,7 +106,7 @@ h1{font-size:clamp(3rem,9vw,7rem);font-weight:900;line-height:1.02;color:#fff;le
 
 /* ---------- quote band ---------- */
 .band{position:relative;min-height:64vh;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.band .bg{position:absolute;inset:0;background:url('img/rehem-2.jpg') center 38%/cover;filter:brightness(.55)}
+.band .bg{position:absolute;inset:0;background:url('img/rehem-2.jpg') center 38%/cover;filter:brightness(.68)}
 .band .veil{position:absolute;inset:0;background:linear-gradient(0deg, var(--bg) 0%, transparent 30%, transparent 75%, var(--bg) 100%)}
 .band blockquote{position:relative;z-index:2;max-width:820px;padding:0 5vw;text-align:center}
 .band blockquote p{font-family:'Frank Ruhl Libre',serif;font-size:clamp(1.5rem,3.4vw,2.5rem);font-weight:400;line-height:1.5;color:#f4f0e6;text-shadow:0 2px 18px rgba(0,0,0,.5)}
@@ -151,7 +151,7 @@ h1{font-size:clamp(3rem,9vw,7rem);font-weight:900;line-height:1.02;color:#fff;le
 .donate{max-width:1240px;margin:0 auto;padding:110px 4vw;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:50px;align-items:center}
 @media(max-width:860px){.donate{grid-template-columns:1fr}}
 .donate h2{font-size:clamp(1.9rem,4.4vw,3.2rem);font-weight:900;color:var(--sand2);line-height:1.2}
-.donate p{color:#c6ccdb;margin-top:16px;max-width:54ch}
+.donate p{color:#d3d9e6;margin-top:16px;max-width:54ch}
 .donate .side{border-inline-start:1px solid var(--line);padding-inline-start:40px}
 @media(max-width:860px){.donate .side{border:none;padding:0}}
 .donate .side .reg{font-size:.82rem;color:var(--dim);margin-top:18px;line-height:1.6}
@@ -172,7 +172,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2)}
 .f-in a{display:block;padding:3px 0;transition:color .2s}
 .f-in a:hover{color:var(--sand2)}
 .f-in h4{font-size:.75rem;letter-spacing:.28em;color:var(--sand);font-weight:600;margin-bottom:12px}
-.f-bot{max-width:1240px;margin:0 auto;padding:0 4vw 30px;font-size:.78rem;color:#6b7386}
+.f-bot{max-width:1240px;margin:0 auto;padding:0 4vw 30px;font-size:.78rem;color:#828b9f}
 
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
 .reveal.on{opacity:1;transform:none}
