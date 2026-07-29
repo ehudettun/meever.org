@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>גלריה — מעבר · מרכז אומנויות ויצירה | מצפה רמון</title>
+<meta name="description" content="גלריית התמונות של עמותת מעבר — מועדון הג׳אז מצפה רמון, בית הספר למוסיקה ״מצפן פנימי״, מועדון הרחם ופסטיבל ג׳אז על הקצה.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500;700;900&family=Assistant:wght@200;300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#1c2540;
+  --bg2:#171f36;
+  --ink:#eef1f7;
+  --dim:#a9b1c6;
+  --sand:#d8b98a;
+  --sand2:#f0dcb4;
+  --line:rgba(216,185,138,.22);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Assistant',sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden;font-weight:300}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:99;opacity:.05;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,h3{font-family:'Frank Ruhl Libre',serif}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+::selection{background:var(--sand);color:#141414}
+.k{font-size:.72rem;letter-spacing:.34em;color:var(--sand);font-weight:600;text-transform:uppercase}
+
+nav{position:fixed;top:0;right:0;left:0;z-index:60;display:flex;align-items:baseline;justify-content:space-between;
+  padding:20px 4vw 16px;background:rgba(23,31,54,.92);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{height:36px}
+.brand .nm{font-family:'Frank Ruhl Libre',serif;font-weight:700;font-size:1.2rem;color:var(--ink)}
+.brand .nm em{font-style:normal;color:var(--sand)}
+nav ul{display:flex;gap:30px;list-style:none}
+nav ul a{font-size:.88rem;color:var(--dim);letter-spacing:.04em;transition:color .2s}
+nav ul a:hover{color:var(--sand2)}
+@media(max-width:900px){nav ul{display:none}}
+
+.page-head{max-width:1240px;margin:0 auto;padding:150px 4vw 20px}
+.page-head h1{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:900;color:#fff;line-height:1.1}
+.page-head p{color:var(--dim);max-width:620px;margin-top:14px}
+.back{display:inline-block;margin-top:18px;font-weight:600;font-size:.95rem;color:var(--sand2);border-bottom:1px solid transparent;padding-bottom:2px;transition:.2s}
+.back:hover{border-color:var(--sand2)}
+
+.gsec{max-width:1240px;margin:0 auto;padding:60px 4vw 20px}
+.gsec .k{display:block;margin-bottom:8px}
+.gsec h2{font-size:clamp(1.6rem,3.4vw,2.4rem);font-weight:700;color:var(--sand2);margin-bottom:6px}
+.gsec .en{font-size:.8rem;letter-spacing:.26em;color:var(--dim);text-transform:uppercase;margin-bottom:26px}
+.masonry{columns:3 260px;column-gap:14px}
+.mitem{break-inside:avoid;margin-bottom:14px;position:relative;overflow:hidden}
+.mitem img{width:100%;transition:transform .7s;filter:saturate(.95)}
+.mitem:hover img{transform:scale(1.035)}
+
+footer{border-top:1px solid var(--line);background:var(--bg2);margin-top:80px}
+.f-bot{max-width:1240px;margin:0 auto;padding:26px 4vw;font-size:.82rem;color:#828b9f;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.f-bot a{color:var(--sand2)}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.on{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="brand">
+    <a href="index.html" style="display:flex;align-items:center;gap:12px">
+      <img src="img/logo-maavar.png" alt="עמותת מעבר">
+      <span class="nm">מעבר <em>·</em> מרכז אומנויות ויצירה</span>
+    </a>
+  </div>
+  <ul>
+    <li><a href="index.html#about">אודות</a></li>
+    <li><a href="index.html#projects">פרויקטים</a></li>
+    <li><a href="index.html#transparency">שקיפות</a></li>
+    <li><a href="index.html#donate">תרומה</a></li>
+    <li><a href="index.html#contact">קשר</a></li>
+  </ul>
+</nav>
+
+<div class="page-head">
+  <span class="k">רגעים מהשטח</span>
+  <h1>הגלריה של מעבר</h1>
+  <p>תמונות מהשנים האחרונות — מהמועדונים, מהכיתות, מהבמות ומהמדבר.</p>
+  <a class="back" href="index.html">→ חזרה לעמוד הבית</a>
+</div>
+
+<section class="gsec">
+  <span class="k">01</span>
+  <h2>מועדון הג׳אז מצפה רמון</h2>
+  <div class="en">Mitzpe Ramon Jazz Club</div>
+  <div class="masonry reveal">
+    <figure class="mitem"><img src="img/icm-1.jpg" alt="קהל במועדון הג׳אז מצפה רמון" loading="lazy"></figure>
+    <figure class="mitem"><img src="img/gal-club-live.jpg" alt="מופע חי במועדון הג׳אז" loading="lazy"></figure>
+    <figure class="mitem"><img src="img/icm-2.jpg" alt="הרכב מופיע במועדון הג׳אז" loading="lazy"></figure>
+    <figure class="mitem"><img src="img/gal-icm-live.jpg" alt="מופע במועדון הג׳אז מצפה רמון" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="gsec">
+  <span class="k">02</span>
+  <h2>בית הספר למוסיקה ״מצפן פנימי״</h2>
+  <div class="en">Internal Compass Music School</div>
+  <div class="masonry reveal">
+    <figure class="mitem"><img src="img/gal-school-class.jpg" alt="שיעור הרכב בבית הספר למוסיקה" loading="lazy"></figure>
+    <figure class="mitem"><img src="img/school-4.jpg" alt="פסנתרן בבית הספר למוסיקה" loading="lazy"></figure>
+    <figure class="mitem"><img src="img/icm-4.jpg" alt="הרכב צ׳לנים על הבמה" loading="lazy"></figure>
+    <figure class="mitem"><img src="img/gal-school-piano2.jpg" alt="תלמיד מנגן בפסנתר" loading="lazy"></figure>
+    <figure class="mitem"><img src="img/school-6.jpg" alt="דפי תווים" loading="lazy"></figure>
+    <figure class="mitem"><img src="img/matanel-program.jpg" alt="תוכנית מתנאל — בית הספר למוסיקה" loading="lazy"></figure>
+    <figure class="mitem"><img src="img/icm-3.jpg" alt="מופע אינטימי" loading="lazy"></figure>
+    <figure class="mitem"><img src="img/school-3.jpg" alt="ידיים על פסנתר" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="gsec">
+  <span class="k">03</span>
+  <h2>מועדון הרחם</h2>
+  <div class="en">The Rehem · Mitzpe Ramon</div>
+  <div class="masonry reveal">
+    <figure class="mitem"><img src="img/rehem-show.jpg" alt="מופע במועדון הרחם" loading="lazy"></figure>
+    <figure class="mitem"><img src="img/rehem-4.jpg" alt="מופע אקוסטי במועדון הרחם" loading="lazy"></figure>
+    <figure class="mitem"><img src="img/gal-rehem-desert.jpg" alt="נגינה במדבר — מועדון הרחם" loading="lazy"></figure>
+    <figure class="mitem"><img src="img/rehem-3.jpg" alt="זמרת במועדון הרחם" loading="lazy"></figure>
+    <figure class="mitem"><img src="img/rehem-1.jpg" alt="אמנית עם כלי קשת" loading="lazy"></figure>
+    <figure class="mitem"><img src="img/rehem-2.jpg" alt="מועדון הרחם מצפה רמון" loading="lazy"></figure>
+    <figure class="mitem"><img src="img/rehem-5.jpg" alt="שיחה בין אמנים" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="gsec">
+  <span class="k">04</span>
+  <h2>פסטיבל ג׳אז על הקצה</h2>
+  <div class="en">Jazz on the Edge Festival · December</div>
+  <div class="masonry reveal">
+    <figure class="mitem"><img src="img/festival-stage.jpg" alt="מופע בפסטיבל ג׳אז על הקצה" loading="lazy"></figure>
+    <figure class="mitem"><img src="img/fest-2.jpg" alt="הרכב אורח בפסטיבל" loading="lazy"></figure>
+    <figure class="mitem"><img src="img/fest-6.jpg" alt="קונטרבס על הבמה" loading="lazy"></figure>
+    <figure class="mitem"><img src="img/fest-1.jpg" alt="אמני הפסטיבל" loading="lazy"></figure>
+    <figure class="mitem"><img src="img/fest-5.jpg" alt="מופע לילה בפסטיבל" loading="lazy"></figure>
+    <figure class="mitem"><img src="img/fest-4.jpg" alt="אווירת הפסטיבל" loading="lazy"></figure>
+  </div>
+</section>
+
+<footer>
+  <div class="f-bot">
+    <span>© מעבר — מרכז אומנויות ויצירה (ע״ר) 580666642</span>
+    <a href="index.html">→ לעמוד הבית</a>
+  </div>
+</footer>
+
+<script>
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');obs.unobserve(e.target)}}),{threshold:.05});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
