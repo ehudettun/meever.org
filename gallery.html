@@ -62,6 +62,27 @@ footer{border-top:1px solid var(--line);background:var(--bg2);margin-top:80px}
 
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
 .reveal.on{opacity:1;transform:none}
+
+/* ---------- mobile menu ---------- */
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:6px;width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:0}
+.menu-btn span{display:block;width:20px;height:2px;background:var(--sand2);transition:.25s}
+nav.open .menu-btn span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+nav.open .menu-btn span:nth-child(2){opacity:0}
+nav.open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:900px){
+  nav{align-items:center;padding:12px 5vw}
+  .menu-btn{display:flex}
+  nav.open{background:rgba(23,31,54,.97);backdrop-filter:blur(12px)}
+  nav.open ul{display:flex;position:absolute;top:100%;right:0;left:0;flex-direction:column;gap:0;
+    background:var(--bg2);border-top:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.35)}
+  nav.open ul li a{display:block;padding:15px 6vw;font-size:1.05rem;color:var(--ink);border-bottom:1px solid var(--line)}
+}
+@media(max-width:520px){
+  .brand img{height:30px}
+  .brand .nm{font-size:1rem}
+  .hero-links{flex-direction:column;gap:12px}
+  .hero-in{padding-bottom:7vh}
+}
 </style>
 </head>
 <body>
@@ -73,6 +94,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2);margin-top:80px}
       <span class="nm">מעבר <em>·</em> מרכז אומנויות ויצירה</span>
     </a>
   </div>
+  <button class="menu-btn" aria-label="תפריט" aria-expanded="false" onclick="var n=this.closest('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))"><span></span><span></span><span></span></button>
   <ul>
     <li><a href="index.html#about">אודות</a></li>
     <li><a href="index.html#projects">פרויקטים</a></li>
@@ -164,5 +186,6 @@ footer{border-top:1px solid var(--line);background:var(--bg2);margin-top:80px}
 const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');obs.unobserve(e.target)}}),{threshold:.05});
 document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
 </script>
+<script>document.querySelectorAll('nav ul a').forEach(a=>a.addEventListener('click',()=>{const n=a.closest('nav');n.classList.remove('open');n.querySelector('.menu-btn').setAttribute('aria-expanded','false')}))</script>
 </body>
 </html>
