@@ -6,6 +6,9 @@
 <title>מדיניות פרטיות — מעבר · מרכז אומנויות ויצירה</title>
 <meta name="description" content="מדיניות הפרטיות של עמותת מעבר (ע״ר 580666642) — איזה מידע נאסף באתר meever.org, כיצד הוא נשמר ומהן הזכויות שלכם.">
 <link rel="canonical" href="https://meever.org/privacy.html">
+<link rel="alternate" hreflang="he" href="https://meever.org/privacy.html">
+<link rel="alternate" hreflang="en" href="https://meever.org/en/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://meever.org/privacy.html">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="מדיניות פרטיות — מעבר · מרכז אומנויות ויצירה">
@@ -91,6 +94,16 @@ nav.open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
   .hero-links{flex-direction:column;gap:12px}
   .hero-in{padding-bottom:7vh}
 }
+
+/* ---------- language switcher ---------- */
+.lang{display:flex;align-items:center;gap:4px;align-self:center;order:3;margin-inline-start:26px}
+.lang a{display:flex;align-items:center;gap:7px;padding:5px 9px;border:1px solid transparent;border-radius:5px;font-size:.8rem;line-height:1.2;color:var(--dim);transition:color .2s,border-color .2s}
+.lang a:hover{color:var(--sand2)}
+.lang a[aria-current]{color:var(--sand2);border-color:var(--line);font-weight:600}
+.lang svg{width:20px;height:14px;flex:none;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+.menu-btn{order:4}
+@media(max-width:900px){.lang{margin-inline-start:auto;margin-inline-end:10px}}
+@media(max-width:520px){.lang{gap:2px}.lang a{padding:4px 6px;gap:5px;font-size:.72rem}.lang svg{width:17px;height:12px}.brand .nm .sub{display:none}}
 </style>
 </head>
 <body>
@@ -99,7 +112,7 @@ nav.open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
   <div class="brand">
     <a href="index.html" style="display:flex;align-items:center;gap:12px">
       <img src="img/logo-maavar.png" alt="עמותת מעבר">
-      <span class="nm">מעבר <em>·</em> מרכז אומנויות ויצירה</span>
+      <span class="nm">מעבר <span class="sub"><em>·</em> מרכז אומנויות ויצירה</span></span>
     </a>
   </div>
   <button class="menu-btn" aria-label="תפריט" aria-expanded="false" onclick="var n=this.closest('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))"><span></span><span></span><span></span></button>
@@ -110,6 +123,7 @@ nav.open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
     <li><a href="index.html#donate">תרומה</a></li>
     <li><a href="index.html#contact">קשר</a></li>
   </ul>
+  <div class="lang" role="navigation" aria-label="בחירת שפה"><a href="privacy.html" hreflang="he" lang="he" dir="rtl" aria-current="page"><svg viewBox="0 0 22 16" aria-hidden="true" focusable="false"><rect width="22" height="16" fill="#fff"/><rect y="1.5" width="22" height="2.5" fill="#0038b8"/><rect y="12" width="22" height="2.5" fill="#0038b8"/><path d="M11 4.9 13.6 9.4H8.4ZM11 11.1 8.4 6.6H13.6Z" fill="none" stroke="#0038b8" stroke-width=".6"/></svg><span>עברית</span></a><a href="en/privacy.html" hreflang="en" lang="en" dir="ltr"><svg viewBox="0 0 19 10" aria-hidden="true" focusable="false"><rect width="19" height="10" fill="#b22234"/><path d="M0 1.15H19M0 2.69H19M0 4.23H19M0 5.77H19M0 7.31H19M0 8.85H19" stroke="#fff" stroke-width=".77"/><rect width="7.6" height="5.38" fill="#3c3b6e"/><g fill="#fff"><circle cx="1.2" cy="1" r=".32"/><circle cx="2.9" cy="1" r=".32"/><circle cx="4.6" cy="1" r=".32"/><circle cx="6.3" cy="1" r=".32"/><circle cx="2.05" cy="2.2" r=".32"/><circle cx="3.75" cy="2.2" r=".32"/><circle cx="5.45" cy="2.2" r=".32"/><circle cx="1.2" cy="3.4" r=".32"/><circle cx="2.9" cy="3.4" r=".32"/><circle cx="4.6" cy="3.4" r=".32"/><circle cx="6.3" cy="3.4" r=".32"/><circle cx="2.05" cy="4.5" r=".32"/><circle cx="3.75" cy="4.5" r=".32"/><circle cx="5.45" cy="4.5" r=".32"/></g></svg><span>English</span></a></div>
 </nav>
 
 <div class="page-head">

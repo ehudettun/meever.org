@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery &ndash; Meev&rsquo;er · Center for Arts and Creativity | Mitzpe Ramon</title>
+<meta name="description" content="Photo gallery of Meev'er: the Mitzpe Ramon Jazz Club, the Internal Compass Music School, the Rehem venue, and the Jazz on the Edge Festival.">
+<link rel="canonical" href="https://meever.org/en/gallery.html">
+<link rel="alternate" hreflang="he" href="https://meever.org/gallery.html">
+<link rel="alternate" hreflang="en" href="https://meever.org/en/gallery.html">
+<link rel="alternate" hreflang="x-default" href="https://meever.org/gallery.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gallery &ndash; Meev&rsquo;er · Center for Arts and Creativity | Mitzpe Ramon">
+<meta property="og:description" content="Photos from the Mitzpe Ramon Jazz Club, the Internal Compass Music School, the Rehem, and the Jazz on the Edge Festival.">
+<meta property="og:url" content="https://meever.org/en/gallery.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="he_IL">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500;700;900&family=Assistant:wght@200;300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#1c2540;
+  --bg2:#171f36;
+  --ink:#eef1f7;
+  --dim:#a9b1c6;
+  --sand:#d8b98a;
+  --sand2:#f0dcb4;
+  --line:rgba(216,185,138,.22);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Assistant',sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden;font-weight:300}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:99;opacity:.05;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,h3{font-family:'Frank Ruhl Libre',serif}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+::selection{background:var(--sand);color:#141414}
+.k{font-size:.72rem;letter-spacing:.34em;color:var(--sand);font-weight:600;text-transform:uppercase}
+
+nav{position:fixed;top:0;right:0;left:0;z-index:60;display:flex;align-items:baseline;justify-content:space-between;
+  padding:20px 4vw 16px;background:rgba(23,31,54,.92);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{height:36px}
+.brand .nm{font-family:'Frank Ruhl Libre',serif;font-weight:700;font-size:1.2rem;color:var(--ink)}
+.brand .nm em{font-style:normal;color:var(--sand)}
+nav ul{display:flex;gap:30px;list-style:none}
+nav ul a{font-size:.88rem;color:var(--dim);letter-spacing:.04em;transition:color .2s}
+nav ul a:hover{color:var(--sand2)}
+@media(max-width:900px){nav ul{display:none}}
+
+.page-head{max-width:1240px;margin:0 auto;padding:150px 4vw 20px}
+.page-head h1{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:900;color:#fff;line-height:1.1}
+.page-head p{color:var(--dim);max-width:620px;margin-top:14px}
+.back{display:inline-block;margin-top:18px;font-weight:600;font-size:.95rem;color:var(--sand2);border-bottom:1px solid transparent;padding-bottom:2px;transition:.2s}
+.back:hover{border-color:var(--sand2)}
+
+.gsec{max-width:1240px;margin:0 auto;padding:60px 4vw 20px}
+.gsec .k{display:block;margin-bottom:8px}
+.gsec h2{font-size:clamp(1.6rem,3.4vw,2.4rem);font-weight:700;color:var(--sand2);margin-bottom:6px}
+.gsec .en{font-size:.8rem;letter-spacing:.26em;color:var(--dim);text-transform:uppercase;margin-bottom:26px}
+.masonry{columns:3 260px;column-gap:14px}
+.mitem{break-inside:avoid;margin-bottom:14px;position:relative;overflow:hidden}
+.mitem img{width:100%;transition:transform .7s;filter:saturate(.95)}
+.mitem:hover img{transform:scale(1.035)}
+
+footer{border-top:1px solid var(--line);background:var(--bg2);margin-top:80px}
+.f-bot{max-width:1240px;margin:0 auto;padding:26px 4vw;font-size:.82rem;color:#828b9f;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.f-bot a{color:var(--sand2)}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.on{opacity:1;transform:none}
+
+/* ---------- mobile menu ---------- */
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:6px;width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:0}
+.menu-btn span{display:block;width:20px;height:2px;background:var(--sand2);transition:.25s}
+nav.open .menu-btn span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+nav.open .menu-btn span:nth-child(2){opacity:0}
+nav.open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:900px){
+  nav{align-items:center;padding:12px 5vw}
+  .menu-btn{display:flex}
+  nav.open{background:rgba(23,31,54,.97);backdrop-filter:blur(12px)}
+  nav.open ul{display:flex;position:absolute;top:100%;right:0;left:0;flex-direction:column;gap:0;
+    background:var(--bg2);border-top:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.35)}
+  nav.open ul li a{display:block;padding:15px 6vw;font-size:1.05rem;color:var(--ink);border-bottom:1px solid var(--line)}
+}
+@media(max-width:520px){
+  .brand img{height:30px}
+  .brand .nm{font-size:1rem}
+  .hero-links{flex-direction:column;gap:12px}
+  .hero-in{padding-bottom:7vh}
+}
+
+/* ---------- language switcher ---------- */
+.lang{display:flex;align-items:center;gap:4px;align-self:center;order:3;margin-inline-start:26px}
+.lang a{display:flex;align-items:center;gap:7px;padding:5px 9px;border:1px solid transparent;border-radius:5px;font-size:.8rem;line-height:1.2;color:var(--dim);transition:color .2s,border-color .2s}
+.lang a:hover{color:var(--sand2)}
+.lang a[aria-current]{color:var(--sand2);border-color:var(--line);font-weight:600}
+.lang svg{width:20px;height:14px;flex:none;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+.menu-btn{order:4}
+@media(max-width:900px){.lang{margin-inline-start:auto;margin-inline-end:10px}}
+@media(max-width:520px){.lang{gap:2px}.lang a{padding:4px 6px;gap:5px;font-size:.72rem}.lang svg{width:17px;height:12px}.brand .nm .sub{display:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="brand">
+    <a href="index.html" style="display:flex;align-items:center;gap:12px">
+      <img src="../img/logo-maavar.png" alt="Meev&rsquo;er logo">
+      <span class="nm">Meev&rsquo;er <span class="sub"><em>·</em> Center for Arts &amp; Creativity</span></span>
+    </a>
+  </div>
+  <button class="menu-btn" aria-label="Menu" aria-expanded="false" onclick="var n=this.closest('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))"><span></span><span></span><span></span></button>
+  <ul>
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="index.html#projects">Projects</a></li>
+    <li><a href="index.html#transparency">Transparency</a></li>
+    <li><a href="index.html#donate">Donate</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+  <div class="lang" role="navigation" aria-label="Choose language"><a href="../gallery.html" hreflang="he" lang="he" dir="rtl"><svg viewBox="0 0 22 16" aria-hidden="true" focusable="false"><rect width="22" height="16" fill="#fff"/><rect y="1.5" width="22" height="2.5" fill="#0038b8"/><rect y="12" width="22" height="2.5" fill="#0038b8"/><path d="M11 4.9 13.6 9.4H8.4ZM11 11.1 8.4 6.6H13.6Z" fill="none" stroke="#0038b8" stroke-width=".6"/></svg><span>עברית</span></a><a href="gallery.html" hreflang="en" lang="en" dir="ltr" aria-current="page"><svg viewBox="0 0 19 10" aria-hidden="true" focusable="false"><rect width="19" height="10" fill="#b22234"/><path d="M0 1.15H19M0 2.69H19M0 4.23H19M0 5.77H19M0 7.31H19M0 8.85H19" stroke="#fff" stroke-width=".77"/><rect width="7.6" height="5.38" fill="#3c3b6e"/><g fill="#fff"><circle cx="1.2" cy="1" r=".32"/><circle cx="2.9" cy="1" r=".32"/><circle cx="4.6" cy="1" r=".32"/><circle cx="6.3" cy="1" r=".32"/><circle cx="2.05" cy="2.2" r=".32"/><circle cx="3.75" cy="2.2" r=".32"/><circle cx="5.45" cy="2.2" r=".32"/><circle cx="1.2" cy="3.4" r=".32"/><circle cx="2.9" cy="3.4" r=".32"/><circle cx="4.6" cy="3.4" r=".32"/><circle cx="6.3" cy="3.4" r=".32"/><circle cx="2.05" cy="4.5" r=".32"/><circle cx="3.75" cy="4.5" r=".32"/><circle cx="5.45" cy="4.5" r=".32"/></g></svg><span>English</span></a></div>
+</nav>
+
+<div class="page-head">
+  <span class="k">Moments from the field</span>
+  <h1>The Meev&rsquo;er Gallery</h1>
+  <p>Photos from recent years &mdash; from our clubs, classrooms, and stages, and from the desert itself.</p>
+  <a class="back" href="index.html">&larr; Back to home</a>
+</div>
+
+<section class="gsec">
+  <span class="k">01</span>
+  <h2>Mitzpe Ramon Jazz Club</h2>
+  <div class="en">Weekly concerts · Since 2007</div>
+  <div class="masonry reveal">
+    <figure class="mitem"><img src="../img/icm-1.jpg" alt="Audience at the Mitzpe Ramon Jazz Club" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/gal-club-live.jpg" alt="Live performance at the Jazz Club" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/icm-2.jpg" alt="A band performing at the Jazz Club" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/gal-icm-live.jpg" alt="Performance at the Mitzpe Ramon Jazz Club" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/students-1.jpg" alt="Student performance at the Jazz Club" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/students-3.jpg" alt="Student performance at the Jazz Club" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/students-2.jpg" alt="Student performance at the Jazz Club" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="gsec">
+  <span class="k">02</span>
+  <h2>Internal Compass Music School</h2>
+  <div class="en">Three-year certificate program</div>
+  <div class="masonry reveal">
+    <figure class="mitem"><img src="../img/gal-school-class.jpg" alt="Ensemble class at the music school" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/school25-1.jpg" alt="Ensemble Week &ndash; piano and saxophone" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/school-4.jpg" alt="Pianist at the music school" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/school25-3.jpg" alt="School ensemble on stage" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/icm-4.jpg" alt="Cello ensemble on stage" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/school25-2.jpg" alt="Vocalist with an ensemble during Ensemble Week" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/gal-school-piano2.jpg" alt="A student playing the piano" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/school25-4.jpg" alt="Saxophone solo" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/matanel-program.jpg" alt="The Matanel Program &ndash; Internal Compass Music School" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="gsec">
+  <span class="k">03</span>
+  <h2>The Rehem</h2>
+  <div class="en">Music venue · Mitzpe Ramon</div>
+  <div class="masonry reveal">
+    <figure class="mitem"><img src="../img/rehem-show.jpg" alt="A performance at the Rehem" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/rehem-4.jpg" alt="Acoustic performance at the Rehem" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/gal-rehem-desert.jpg" alt="Playing music in the desert &ndash; the Rehem" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/rehem-3.jpg" alt="A singer at the Rehem" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/rehem-1.jpg" alt="An artist with a bowed string instrument" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/rehem-2.jpg" alt="The Rehem, Mitzpe Ramon" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/rehem-7.jpg" alt="Live performance at the Rehem" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/rehem-6.jpg" alt="Atmosphere at the Rehem bar" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/rehem-5.jpg" alt="Artists in conversation" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="gsec">
+  <span class="k">04</span>
+  <h2>Jazz on the Edge Festival</h2>
+  <div class="en">Every December</div>
+  <div class="masonry reveal">
+    <figure class="mitem"><img src="../img/festival-stage.jpg" alt="Performance at the Jazz on the Edge Festival" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/fest25-1.jpg" alt="Trumpeter at the 2025 festival" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/fest-2.jpg" alt="A guest ensemble at the festival" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/fest25-2.jpg" alt="Performance at the 2025 festival" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/fest-6.jpg" alt="Double bass on stage" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/fest25-3.jpg" alt="The audience at the 2025 festival" loading="lazy"></figure>
+    <figure class="mitem"><img src="../img/fest-1.jpg" alt="Festival artists" loading="lazy"></figure>
+  </div>
+</section>
+
+<footer>
+  <div class="f-bot">
+    <span>&copy; Meev&rsquo;er &ndash; Center for Arts and Creativity (R.A.) 580666642</span>
+    <span><a href="privacy.html">Privacy Policy</a> · <a href="index.html">&larr; Home</a></span>
+  </div>
+</footer>
+
+<script>
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');obs.unobserve(e.target)}}),{threshold:.05});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+<script>document.querySelectorAll('nav ul a').forEach(a=>a.addEventListener('click',()=>{const n=a.closest('nav');n.classList.remove('open');n.querySelector('.menu-btn').setAttribute('aria-expanded','false')}))</script>
+</body>
+</html>

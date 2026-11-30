@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy &ndash; Meev&rsquo;er · Center for Arts and Creativity</title>
+<meta name="description" content="Privacy policy of Meev'er (Reg. No. 580666642): what information is collected on meever.org, how it is stored, and what your rights are.">
+<link rel="canonical" href="https://meever.org/en/privacy.html">
+<link rel="alternate" hreflang="he" href="https://meever.org/privacy.html">
+<link rel="alternate" hreflang="en" href="https://meever.org/en/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://meever.org/privacy.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Privacy Policy &ndash; Meev&rsquo;er · Center for Arts and Creativity">
+<meta property="og:description" content="Privacy policy of Meev'er (Reg. No. 580666642).">
+<meta property="og:url" content="https://meever.org/en/privacy.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="he_IL">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500;700;900&family=Assistant:wght@200;300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#1c2540;
+  --bg2:#171f36;
+  --ink:#eef1f7;
+  --dim:#a9b1c6;
+  --sand:#d8b98a;
+  --sand2:#f0dcb4;
+  --line:rgba(216,185,138,.22);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Assistant',sans-serif;background:var(--bg);color:var(--ink);line-height:1.85;overflow-x:hidden;font-weight:300}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:99;opacity:.05;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,h3{font-family:'Frank Ruhl Libre',serif}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+::selection{background:var(--sand);color:#141414}
+.k{font-size:.72rem;letter-spacing:.34em;color:var(--sand);font-weight:600;text-transform:uppercase}
+
+nav{position:fixed;top:0;right:0;left:0;z-index:60;display:flex;align-items:baseline;justify-content:space-between;
+  padding:20px 4vw 16px;background:rgba(23,31,54,.92);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{height:36px}
+.brand .nm{font-family:'Frank Ruhl Libre',serif;font-weight:700;font-size:1.2rem;color:var(--ink)}
+.brand .nm em{font-style:normal;color:var(--sand)}
+nav ul{display:flex;gap:30px;list-style:none}
+nav ul a{font-size:.88rem;color:var(--dim);letter-spacing:.04em;transition:color .2s}
+nav ul a:hover{color:var(--sand2)}
+@media(max-width:900px){nav ul{display:none}}
+
+.page-head{max-width:880px;margin:0 auto;padding:150px 4vw 10px}
+.page-head h1{font-size:clamp(2.2rem,5.4vw,3.6rem);font-weight:900;color:#fff;line-height:1.15}
+.page-head p.lede{color:var(--dim);margin-top:14px}
+.page-head .upd{margin-top:10px;font-size:.85rem;color:#828b9f}
+.back{display:inline-block;margin-top:18px;font-weight:600;font-size:.95rem;color:var(--sand2);border-bottom:1px solid transparent;padding-bottom:2px;transition:.2s}
+.back:hover{border-color:var(--sand2)}
+
+.doc{max-width:880px;margin:0 auto;padding:30px 4vw 40px}
+.doc section{padding:26px 0;border-top:1px solid var(--line)}
+.doc section:first-child{border-top:none}
+.doc h2{font-size:clamp(1.25rem,2.6vw,1.6rem);font-weight:700;color:var(--sand2);margin-bottom:10px}
+.doc h3{font-size:1.02rem;font-weight:600;color:var(--ink);margin:16px 0 6px}
+.doc p{color:#cfd5e2;margin-bottom:12px}
+.doc ul{margin:0 0 12px 18px;color:#cfd5e2}
+.doc li{margin-bottom:7px}
+.doc a.in{color:var(--sand2);border-bottom:1px solid rgba(240,220,180,.35)}
+.doc a.in:hover{border-color:var(--sand2)}
+.doc .note{background:rgba(216,185,138,.07);border-left:2px solid var(--sand);padding:14px 16px;color:#dfe4ee;font-size:.95rem}
+.doc .ltr{direction:ltr;display:inline-block}
+
+footer{border-top:1px solid var(--line);background:var(--bg2);margin-top:60px}
+.f-bot{max-width:1240px;margin:0 auto;padding:26px 4vw;font-size:.82rem;color:#828b9f;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.f-bot a:hover{color:var(--sand2)}
+
+/* ---------- mobile menu ---------- */
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:6px;width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:0}
+.menu-btn span{display:block;width:20px;height:2px;background:var(--sand2);transition:.25s}
+nav.open .menu-btn span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+nav.open .menu-btn span:nth-child(2){opacity:0}
+nav.open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:900px){
+  nav{align-items:center;padding:12px 5vw}
+  .menu-btn{display:flex}
+  nav.open{background:rgba(23,31,54,.97);backdrop-filter:blur(12px)}
+  nav.open ul{display:flex;position:absolute;top:100%;right:0;left:0;flex-direction:column;gap:0;
+    background:var(--bg2);border-top:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.35)}
+  nav.open ul li a{display:block;padding:15px 6vw;font-size:1.05rem;color:var(--ink);border-bottom:1px solid var(--line)}
+}
+@media(max-width:520px){
+  .brand img{height:30px}
+  .brand .nm{font-size:1rem}
+  .hero-links{flex-direction:column;gap:12px}
+  .hero-in{padding-bottom:7vh}
+}
+
+/* ---------- language switcher ---------- */
+.lang{display:flex;align-items:center;gap:4px;align-self:center;order:3;margin-inline-start:26px}
+.lang a{display:flex;align-items:center;gap:7px;padding:5px 9px;border:1px solid transparent;border-radius:5px;font-size:.8rem;line-height:1.2;color:var(--dim);transition:color .2s,border-color .2s}
+.lang a:hover{color:var(--sand2)}
+.lang a[aria-current]{color:var(--sand2);border-color:var(--line);font-weight:600}
+.lang svg{width:20px;height:14px;flex:none;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+.menu-btn{order:4}
+@media(max-width:900px){.lang{margin-inline-start:auto;margin-inline-end:10px}}
+@media(max-width:520px){.lang{gap:2px}.lang a{padding:4px 6px;gap:5px;font-size:.72rem}.lang svg{width:17px;height:12px}.brand .nm .sub{display:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="brand">
+    <a href="index.html" style="display:flex;align-items:center;gap:12px">
+      <img src="../img/logo-maavar.png" alt="Meev&rsquo;er logo">
+      <span class="nm">Meev&rsquo;er <span class="sub"><em>·</em> Center for Arts &amp; Creativity</span></span>
+    </a>
+  </div>
+  <button class="menu-btn" aria-label="Menu" aria-expanded="false" onclick="var n=this.closest('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))"><span></span><span></span><span></span></button>
+  <ul>
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="index.html#projects">Projects</a></li>
+    <li><a href="index.html#transparency">Transparency</a></li>
+    <li><a href="index.html#donate">Donate</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+  <div class="lang" role="navigation" aria-label="Choose language"><a href="../privacy.html" hreflang="he" lang="he" dir="rtl"><svg viewBox="0 0 22 16" aria-hidden="true" focusable="false"><rect width="22" height="16" fill="#fff"/><rect y="1.5" width="22" height="2.5" fill="#0038b8"/><rect y="12" width="22" height="2.5" fill="#0038b8"/><path d="M11 4.9 13.6 9.4H8.4ZM11 11.1 8.4 6.6H13.6Z" fill="none" stroke="#0038b8" stroke-width=".6"/></svg><span>עברית</span></a><a href="privacy.html" hreflang="en" lang="en" dir="ltr" aria-current="page"><svg viewBox="0 0 19 10" aria-hidden="true" focusable="false"><rect width="19" height="10" fill="#b22234"/><path d="M0 1.15H19M0 2.69H19M0 4.23H19M0 5.77H19M0 7.31H19M0 8.85H19" stroke="#fff" stroke-width=".77"/><rect width="7.6" height="5.38" fill="#3c3b6e"/><g fill="#fff"><circle cx="1.2" cy="1" r=".32"/><circle cx="2.9" cy="1" r=".32"/><circle cx="4.6" cy="1" r=".32"/><circle cx="6.3" cy="1" r=".32"/><circle cx="2.05" cy="2.2" r=".32"/><circle cx="3.75" cy="2.2" r=".32"/><circle cx="5.45" cy="2.2" r=".32"/><circle cx="1.2" cy="3.4" r=".32"/><circle cx="2.9" cy="3.4" r=".32"/><circle cx="4.6" cy="3.4" r=".32"/><circle cx="6.3" cy="3.4" r=".32"/><circle cx="2.05" cy="4.5" r=".32"/><circle cx="3.75" cy="4.5" r=".32"/><circle cx="5.45" cy="4.5" r=".32"/></g></svg><span>English</span></a></div>
+</nav>
+
+<div class="page-head">
+  <span class="k">Nonprofit documents</span>
+  <h1>Privacy Policy</h1>
+  <p class="lede">Meev&rsquo;er &ndash; Center for Arts and Creativity (Reg. No. 580666642) respects the privacy of visitors to
+  <span class="ltr">meever.org</span> and of the donors, students, and participants in our activities.
+  This document explains what information we collect, why, with whom it is shared, and what your rights are.</p>
+  <p class="upd">Last updated: September 10, 2026</p>
+  <a class="back" href="index.html">&larr; Back to home</a>
+</div>
+
+<div class="doc">
+
+  <section>
+    <h2>1. Who We Are</h2>
+    <p>The database owner and website operator is <strong>Meev&rsquo;er &ndash; Center for Arts and Creativity (R.A.)</strong>, nonprofit registration no. 580666642,
+    registered address: 18/4 Nahal Sira St., Mitzpe Ramon 8060000, Israel.</p>
+    <p>For any privacy-related inquiry, please write to
+    <a class="in ltr" href="mailto:internalcompassmusic@gmail.com">internalcompassmusic@gmail.com</a>.</p>
+    <div class="note">
+      <strong>Scope of this policy:</strong> This policy applies to Meev&rsquo;er &ndash; Center for Arts and Creativity (Reg. No. 580666642)
+      and to all projects and websites it operates, including <span class="ltr">meever.org</span>,
+      <span class="ltr">internalcompassmusic.com</span>, and our activity and event pages,
+      as well as to lead forms run on Meta&rsquo;s platforms &mdash; Facebook and Instagram.
+    </div>
+  </section>
+
+  <section>
+    <h2>2. What Information We Collect</h2>
+    <h3>Information you provide voluntarily</h3>
+    <ul>
+      <li><strong>Inquiries and contact</strong> &mdash; your name, email address, phone number, and message content, when you email us or contact us through our project websites.</li>
+      <li><strong>Donations</strong> &mdash; your name, contact details, and donation details, in order to issue receipts and to report as required by law.</li>
+      <li><strong>Registration for activities</strong> &mdash; details of students and participants in courses, workshops, and events, as provided in registration forms:
+      full name, email address, phone number, date of birth, instrument, and musical background.</li>
+      <li><strong>Social media lead forms</strong> &mdash; when you fill out an inquiry form in one of our ads on Facebook or
+      Instagram, we receive from Meta the details you entered in the form: name, email address, phone number, and answers to any questions
+      included in the form.</li>
+    </ul>
+    <h3>Information collected automatically</h3>
+    <p>This page and the <span class="ltr">meever.org</span> website are a static site hosted on GitHub Pages, and do not run any
+    tracking or advertising systems. The <span class="ltr">internalcompassmusic.com</span> website is built on the Wix platform and runs
+    analytics and advertising tools, as detailed below. On all of our websites, the hosting servers log technical access data &mdash; IP address, browser type
+    and operating system, time of access, and the page viewed &mdash; for operational, security, and abuse-prevention purposes.</p>
+    <h3>Analytics and advertising tools on internalcompassmusic.com</h3>
+    <p>The following tools are installed on that website and collect information about your browsing through cookies and similar identifiers:</p>
+    <ul>
+      <li><strong>Meta Pixel (Facebook Pixel)</strong> &mdash; records page views and on-site actions and transmits them to Meta,
+      including through a server-to-server interface (Conversions API). This information is used to measure ad performance and to build custom
+      advertising audiences and lookalike audiences (remarketing).</li>
+      <li><strong>Google Analytics</strong> &mdash; usage statistics and site traffic analysis.</li>
+      <li><strong>Google Ads and Google Tag Manager</strong> &mdash; conversion tracking and targeted advertising on the Google network,
+      including the DoubleClick ad network.</li>
+      <li><strong>Wix Analytics</strong> &mdash; usage data collected by the website platform.</li>
+    </ul>
+    <p>Information collected by these tools is transferred to these providers and may also be processed outside Israel, in accordance with their privacy policies.
+    You can limit this tracking as described in the Cookies section below.</p>
+  </section>
+
+  <section>
+    <h2>3. Cookies</h2>
+    <p>The <span class="ltr">meever.org</span> website does not set cookies and does not use them to identify visitors.</p>
+    <p>The <span class="ltr">internalcompassmusic.com</span> website uses cookies &mdash; cookies necessary for the site to function,
+    analytics cookies, and advertising and tracking cookies on behalf of Meta and Google, as detailed in Section 2. In addition, external services
+    we link to &mdash; most notably our donation pages &mdash; use their own cookies in accordance with their own policies.</p>
+    <p>You can block or delete cookies at any time through your browser settings. You can also manage your advertising preferences directly with
+    the providers: in the ad settings of your Facebook/Instagram account, and through
+    <a class="in" href="https://adssettings.google.com/" target="_blank" rel="noopener">Google&rsquo;s ad settings</a>
+    or the <a class="in" href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics opt-out browser add-on</a>.
+    Blocking advertising cookies does not affect your ability to browse the website.</p>
+  </section>
+
+  <section>
+    <h2>4. Third-Party Services</h2>
+    <p>To operate our websites and activities, we rely on the following providers, each of which operates under its own privacy policy:</p>
+    <ul>
+      <li><strong>GitHub Pages</strong> &mdash; hosting for <span class="ltr">meever.org</span>.</li>
+      <li><strong>Wix</strong> &mdash; the platform for <span class="ltr">internalcompassmusic.com</span>, including hosting,
+      registration forms, event management, and an online store.</li>
+      <li><strong>Meta (Facebook / Instagram)</strong> &mdash; measurement pixel, Conversions API, advertising audiences, and lead forms.</li>
+      <li><strong>Google</strong> &mdash; Google Analytics, Google Ads, and Google Tag Manager for measurement and advertising.</li>
+      <li><strong>Google Fonts</strong> &mdash; loading the fonts displayed on the website; when fonts load, the visitor&rsquo;s IP address is sent to Google&rsquo;s servers.</li>
+      <li><strong>Sumit</strong> &mdash; processing of donations in Israeli shekels and issuing receipts. Credit card details are submitted directly to the payment processor
+      and are never stored by us.</li>
+      <li><strong>PayPal</strong> &mdash; processing of international donations. Here too, payment details are submitted directly to PayPal.</li>
+      <li><strong>Google Workspace / Gmail</strong> &mdash; receiving email inquiries and managing correspondence.</li>
+    </ul>
+    <p>We do not sell, rent, or trade personal information, and we do not share it with third parties for marketing purposes.</p>
+  </section>
+
+  <section>
+    <h2>5. How We Use Information</h2>
+    <ul>
+      <li>Responding to inquiries and maintaining ongoing contact.</li>
+      <li>Processing donations, issuing receipts, and maintaining the nonprofit&rsquo;s records.</li>
+      <li>Managing registration for courses, workshops, and events.</li>
+      <li>Sending updates about the nonprofit&rsquo;s activities &mdash; only to those who requested them; you may unsubscribe at any time.</li>
+      <li>Measuring the performance of our website and ads, and promoting the nonprofit&rsquo;s activities to relevant audiences &mdash; including showing ads
+      to people who have already visited the website (remarketing) and building lookalike audiences.</li>
+      <li>Complying with reporting and regulatory obligations that apply to a registered nonprofit in Israel, including toward the Registrar of Nonprofits and the Israel Tax Authority.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. Lead Forms and Ads on Meta (Facebook and Instagram)</h2>
+    <p>We run ads on Facebook and Instagram, some of which include an inquiry form (Lead Form) that is filled out within the platform
+    itself. When you submit such a form:</p>
+    <ul>
+      <li>We receive from Meta the details you provided &mdash; usually your name, email address, and phone number, and sometimes answers
+      to additional questions about your interests.</li>
+      <li>We use these details to contact you regarding your inquiry &mdash; information about courses, events, festivals,
+      and the nonprofit&rsquo;s activities.</li>
+      <li>We do not sell this information or pass it on to commercial parties.</li>
+      <li>You may request at any time that your details be deleted or that we stop contacting you, at the email address listed in Section 13.</li>
+    </ul>
+    <p>Information submitted in the form is also collected and processed by Meta in accordance with
+    <a class="in" href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">its privacy policy</a>.
+    We recommend reviewing it in addition to this document.</p>
+  </section>
+
+  <section>
+    <h2>7. Data Retention and Security</h2>
+    <p>Information is kept for as long as it is needed for the purpose for which it was provided, and thereafter for the period required by law &mdash; for example, donation records
+    and receipts are retained in accordance with the legal requirements applicable to nonprofits. We take reasonable measures to secure information, including restricting access
+    to authorized staff of the nonprofit and using reputable providers. However, we cannot guarantee absolute security of information transmitted over the internet.</p>
+  </section>
+
+  <section>
+    <h2>8. Your Rights</h2>
+    <p>Under Israel&rsquo;s Protection of Privacy Law, 5741-1981, and its regulations, you are entitled to review the information held about you, to request correction of information
+    that is inaccurate, incomplete, or out of date, and to request its deletion where there is no legal obligation to retain it. You may also ask at any time
+    to stop receiving mailings from the nonprofit.</p>
+    <p>You may also object to the use of your information for targeted advertising &mdash; either by contacting us or through the cookie
+    and ad settings described in Section 3.</p>
+    <p>To make such a request, please write to us at
+    <a class="in ltr" href="mailto:internalcompassmusic@gmail.com">internalcompassmusic@gmail.com</a>.
+    We will respond to your request within a reasonable time.</p>
+  </section>
+
+  <section>
+    <h2>9. Children&rsquo;s Privacy</h2>
+    <p>Some of the nonprofit&rsquo;s activities are intended for children and teenagers. Information about minors is collected only as part of registration for activities and through
+    a parent or guardian. We do not collect information directly from minors through the website. A parent who wishes to review or delete information about their child
+    is welcome to contact us.</p>
+  </section>
+
+  <section>
+    <h2>10. Photos and Event Documentation</h2>
+    <p>We take photographs at the nonprofit&rsquo;s events and activities and may publish photos and videos on our website and social media for documentation
+    and public relations purposes. Anyone who does not wish their photo to be published is welcome to let us know, and we will remove it.</p>
+  </section>
+
+  <section>
+    <h2>11. Links to Other Websites</h2>
+    <p>The website contains links to external websites, including the nonprofit&rsquo;s project websites, donation pages, and GuideStar.
+    This privacy policy does not apply to those websites, and we recommend reviewing the privacy policy of each website separately.</p>
+  </section>
+
+  <section>
+    <h2>12. Changes to This Policy</h2>
+    <p>We may update this policy from time to time. The updated version will be published on this page, with the date of the last update shown at the top.
+    Continued use of the website after an update is published constitutes acceptance of the updated version.</p>
+  </section>
+
+  <section>
+    <h2>13. Contact Us</h2>
+    <p>Meev&rsquo;er &ndash; Center for Arts and Creativity (R.A.) 580666642<br>
+    18/4 Nahal Sira St., Mitzpe Ramon 8060000, Israel<br>
+    Email: <a class="in ltr" href="mailto:internalcompassmusic@gmail.com">internalcompassmusic@gmail.com</a></p>
+    <a class="back" href="index.html">&larr; Back to home</a>
+  </section>
+
+</div>
+
+<footer>
+  <div class="f-bot">
+    <span>&copy; Meev&rsquo;er &ndash; Center for Arts and Creativity (R.A.) 580666642</span>
+    <a href="index.html">&larr; Home</a>
+  </div>
+</footer>
+
+<script>document.querySelectorAll('nav ul a').forEach(a=>a.addEventListener('click',()=>{const n=a.closest('nav');n.classList.remove('open');n.querySelector('.menu-btn').setAttribute('aria-expanded','false')}))</script>
+</body>
+</html>
