@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HaRechem Venue, Mitzpe Ramon — Alternative Culture, Concerts & Events</title>
-<meta name="description" content="HaRechem Venue in the Artists' Quarter of Mitzpe Ramon: over a hundred performances a year, workshops and events, hosting Israel's finest artists.">
+<title>HaRechem Venue, Mitzpe Ramon | Alternative Culture, Concerts &amp; Events</title>
+<meta name="description" content="HaRechem Venue in the Artists' Quarter of Mitzpe Ramon: over a hundred performances a year, parties, workshops, private events, and Israel's finest artists.">
 <link rel="canonical" href="https://meever.org/en/harechem.html">
 <link rel="alternate" hreflang="he" href="https://meever.org/harechem.html">
 <link rel="alternate" hreflang="en" href="https://meever.org/en/harechem.html">
 <link rel="alternate" hreflang="x-default" href="https://meever.org/harechem.html">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
-<meta property="og:title" content="HaRechem Venue, Mitzpe Ramon — Alternative Culture, Concerts & Events">
-<meta property="og:description" content="HaRechem Venue in the Artists' Quarter of Mitzpe Ramon: over a hundred performances a year, workshops and events, hosting Israel's finest artists.">
+<meta property="og:title" content="HaRechem Venue, Mitzpe Ramon | Alternative Culture, Concerts &amp; Events">
+<meta property="og:description" content="HaRechem Venue in the Artists' Quarter of Mitzpe Ramon: over a hundred performances a year, parties, workshops, private events, and Israel's finest artists.">
 <meta property="og:url" content="https://meever.org/en/harechem.html">
-<meta property="og:image" content="https://meever.org/img/rehem-show.jpg">
+<meta property="og:image" content="https://meever.org/img/lp/rehem-b.jpg">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="he_IL">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -107,20 +107,70 @@ nav.open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 @media(max-width:900px){.lang{margin-inline-start:auto;margin-inline-end:10px}}
 @media(max-width:520px){.lang{gap:2px}.lang a{padding:4px 6px;gap:5px;font-size:.72rem}.lang svg{width:17px;height:12px}.brand .nm .sub{display:none}}
 
-.lp-hero{max-width:1100px;margin:22px auto 0;padding:0 4vw;display:grid;grid-template-columns:2fr 1fr;gap:10px}
-.lp-hero img{width:100%;height:100%;object-fit:cover;border-radius:4px;max-height:420px}
-.lp-hero .side{display:grid;gap:10px}
-@media(max-width:700px){.lp-hero{grid-template-columns:1fr}.lp-hero .side{grid-template-columns:1fr 1fr}}
-.facts{list-style:none;margin:0 0 12px!important;display:grid;gap:8px}
-.facts li{padding:10px 14px;border:1px solid var(--line);border-radius:4px;background:rgba(216,185,138,.05)}
-.facts b{color:var(--sand2);font-weight:600}
-.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 6px}
-.cta{display:inline-block;padding:13px 26px;border-radius:4px;font-weight:700;font-size:1.05rem;background:var(--sand);color:#171310;transition:.2s}
+.lp-hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;overflow:hidden;margin-top:0}
+.lp-hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04);animation:kb 18s ease-out forwards}
+@keyframes kb{to{transform:scale(1)}}
+.lp-hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,31,54,.35) 0%,rgba(23,31,54,.15) 40%,rgba(23,31,54,.92) 88%,var(--bg) 100%)}
+.lp-hero .in{position:relative;z-index:2;max-width:1100px;width:100%;margin:0 auto;padding:0 4vw 70px}
+.lp-hero h1{font-size:clamp(2.6rem,7vw,5.2rem);font-weight:900;color:#fff;line-height:1.05;text-shadow:0 2px 30px rgba(0,0,0,.4)}
+.lp-hero .en{font-size:.8rem;letter-spacing:.32em;color:var(--sand);text-transform:uppercase;margin:10px 0 0}
+.lp-hero .lede{max-width:640px;font-size:clamp(1.05rem,1.9vw,1.3rem);color:#e7ebf3;margin-top:16px;font-weight:400}
+.lp-hero .cta-row{margin-top:26px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 4vw}
+.intro{padding:70px 0 30px;display:grid;grid-template-columns:1.3fr 1fr;gap:60px;align-items:start}
+.intro p.big{font-family:'Frank Ruhl Libre',serif;font-size:clamp(1.3rem,2.4vw,1.75rem);line-height:1.6;color:#fff;font-weight:400}
+.intro p{color:#cfd5e2;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.stats>div{background:var(--bg2);padding:22px 18px}
+.stats b{display:block;font-family:'Frank Ruhl Libre',serif;font-size:clamp(1.3rem,3.2vw,2.1rem);overflow-wrap:anywhere;color:var(--sand2);line-height:1.1;font-weight:700}
+.stats span{font-size:.88rem;color:var(--dim)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:50px 0;align-items:stretch;background:var(--bg2);border-radius:6px;overflow:hidden}
+.split img{width:100%;height:100%;min-height:380px;object-fit:cover}
+.split .tx{padding:50px 44px;display:flex;flex-direction:column;justify-content:center}
+.split.rev .tx{order:-1}
+.split h2,.sec h2{font-size:clamp(1.6rem,3.2vw,2.3rem);color:#fff;font-weight:700;line-height:1.2;margin-bottom:14px}
+.split p{color:#cfd5e2;margin-bottom:12px}
+.k2{font-size:.72rem;letter-spacing:.3em;color:var(--sand);font-weight:600;text-transform:uppercase;display:block;margin-bottom:10px}
+.feat{list-style:none;display:grid;gap:12px;margin-top:6px}
+.feat li{padding-inline-start:22px;position:relative;color:#dfe4ee}
+.feat li::before{content:'';position:absolute;inset-inline-start:0;top:.75em;width:10px;height:1px;background:var(--sand)}
+.feat b{color:var(--sand2);font-weight:700}
+.sec{padding:40px 0}
+.mosaic{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;gap:8px;margin-top:20px}
+.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:4px;transition:transform .5s,filter .5s;filter:saturate(.9)}
+.mosaic a,.mosaic div{overflow:hidden;border-radius:4px}
+.mosaic div:hover img{transform:scale(1.05);filter:saturate(1.1)}
+.mosaic .w2{grid-column:span 2}.mosaic .h2{grid-row:span 2}
+.lineup{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:20px}
+.lineup img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:4px;border:1px solid var(--line)}
+.band{position:relative;margin:60px 0 0;padding:110px 4vw;text-align:center;overflow:hidden}
+.band>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.band::after{content:'';position:absolute;inset:0;background:rgba(18,24,42,.78)}
+.band .in{position:relative;z-index:2;max-width:720px;margin:0 auto}
+.band h2{font-size:clamp(1.8rem,4vw,2.8rem);color:#fff;font-weight:900;line-height:1.2}
+.band p{color:#e1e6ef;margin:12px 0 24px;font-size:1.08rem}
+.band .cta-row{justify-content:center}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.cta{display:inline-block;padding:14px 30px;border-radius:4px;font-weight:700;font-size:1.05rem;background:var(--sand);color:#171310;transition:.2s;box-shadow:0 8px 30px rgba(0,0,0,.25)}
 .cta:hover{background:var(--sand2);transform:translateY(-2px)}
-.cta.ghost{background:transparent;color:var(--sand2);border:1px solid var(--sand)}
-.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:10px}
-.more a{padding:14px;border:1px solid var(--line);border-radius:4px;color:var(--sand2);font-weight:600}
-.more a:hover{background:rgba(216,185,138,.08)}
+.cta.ghost{background:rgba(23,31,54,.35);color:var(--sand2);border:1px solid var(--sand);box-shadow:none}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.info>div{border:1px solid var(--line);border-radius:6px;padding:20px}
+.info .t{font-size:.72rem;letter-spacing:.24em;color:var(--sand);text-transform:uppercase;font-weight:600}
+.info .v{color:#eef1f7;margin-top:6px}
+.org{margin:60px auto 0;max-width:1100px;padding:0 4vw}
+.org .box{border-inline-start:2px solid var(--sand);background:rgba(216,185,138,.06);padding:20px 22px;color:#dfe4ee}
+.org a{color:var(--sand2);border-bottom:1px solid rgba(240,220,180,.4)}
+.others{max-width:1100px;margin:50px auto 70px;padding:0 4vw}
+.others h2{font-size:1.5rem;color:#fff;margin-bottom:16px}
+.ocards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.ocards a{position:relative;display:block;height:200px;border-radius:6px;overflow:hidden}
+.ocards img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.ocards a:hover img{transform:scale(1.06)}
+.ocards span{position:absolute;inset:auto 0 0 0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(15,20,35,.92));color:#fff;font-family:'Frank Ruhl Libre',serif;font-weight:700;font-size:1.2rem}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}.rv.on{opacity:1;transform:none}
+@media(max-width:860px){.lp-hero .en{letter-spacing:.14em;font-size:.7rem}.mosaic .w2.h2{grid-row:span 2}.lp-hero .in{padding-bottom:44px}.lp-hero h1{font-size:clamp(2.1rem,9vw,3rem)}.intro,.split{grid-template-columns:1fr}.split.rev .tx{order:0}.split .tx{padding:34px 24px}.split img{min-height:260px}
+.mosaic{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}.lineup{grid-template-columns:repeat(2,1fr)}.info,.ocards{grid-template-columns:1fr}.lp-hero{min-height:78vh}}
 </style>
 </head>
 <body>
@@ -143,27 +193,17 @@ nav.open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
   <div class="lang" role="navigation" aria-label="Choose language"><a href="../harechem.html" hreflang="he" lang="he" dir="rtl"><svg viewBox="0 0 22 16" aria-hidden="true" focusable="false"><rect width="22" height="16" fill="#fff"/><rect y="1.5" width="22" height="2.5" fill="#0038b8"/><rect y="12" width="22" height="2.5" fill="#0038b8"/><path d="M11 4.9 13.6 9.4H8.4ZM11 11.1 8.4 6.6H13.6Z" fill="none" stroke="#0038b8" stroke-width=".6"/></svg><span>עברית</span></a><a href="harechem.html" hreflang="en" lang="en" dir="ltr" aria-current="page"><svg viewBox="0 0 19 10" aria-hidden="true" focusable="false"><rect width="19" height="10" fill="#b22234"/><path d="M0 1.15H19M0 2.69H19M0 4.23H19M0 5.77H19M0 7.31H19M0 8.85H19" stroke="#fff" stroke-width=".77"/><rect width="7.6" height="5.38" fill="#3c3b6e"/><g fill="#fff"><circle cx="1.2" cy="1" r=".32"/><circle cx="2.9" cy="1" r=".32"/><circle cx="4.6" cy="1" r=".32"/><circle cx="6.3" cy="1" r=".32"/><circle cx="2.05" cy="2.2" r=".32"/><circle cx="3.75" cy="2.2" r=".32"/><circle cx="5.45" cy="2.2" r=".32"/><circle cx="1.2" cy="3.4" r=".32"/><circle cx="2.9" cy="3.4" r=".32"/><circle cx="4.6" cy="3.4" r=".32"/><circle cx="6.3" cy="3.4" r=".32"/><circle cx="2.05" cy="4.5" r=".32"/><circle cx="3.75" cy="4.5" r=".32"/><circle cx="5.45" cy="4.5" r=".32"/></g></svg><span>English</span></a></div>
 </nav>
 
-<div class="page-head">
-  <span class="k">A project of Meev'er</span>
-  <h1>HaRechem Venue</h1>
-  <p class="lede">A home for alternative culture, creativity, and the human spirit, in the Artists' Quarter of Mitzpe Ramon.</p>
-</div>
-<div class="lp-hero"><img src="../img/rehem-show.jpg" alt="HaRechem Venue"><div class="side"><img src="../img/rehem-1.jpg" alt="HaRechem Venue" loading="lazy"><img src="../img/gal-rehem-desert.jpg" alt="HaRechem Venue" loading="lazy"></div></div>
-<div class="doc">
-<section><h2>About HaRechem</h2>
-<p>HaRechem began as a small place in the Artists' Quarter of Mitzpe Ramon and grew into a cultural institution: over a hundred performances a year, events, workshops, and Israel's finest artists on its stage. For more than a decade it has been the home of the Mitzpe Ramon scene.</p></section>
-<section><h2>What's on</h2>
-<ul class="facts"><li><b>Live shows</b> nearly every week: music, stand-up, and solo performances.</li>
-<li><b>Parties and special events</b> throughout the year.</li>
-<li><b>Workshops and private events</b> for groups.</li>
-<li><b>HaBrach</b>: the venue's bar and kitchen, with the true Mitzpe Ramon vibe.</li></ul></section>
-<section><h2>Getting here</h2>
-<p>10/1 Har Boker St., Artists' Quarter, Mitzpe Ramon</p>
-<div class="cta-row"><a class="cta" data-conv="harechem_events" href="https://rehemvenue.com/" target="_blank" rel="noopener">All events &amp; tickets &rarr;</a></div></section>
-<section><p class="note">Meev'er · Center for Arts &amp; Creativity is a registered Israeli nonprofit (no. 580666642) that runs the Jazz Club, the Internal Compass Music School, HaRechem Venue, and the Jazz on the Edge Festival in Mitzpe Ramon. <a class="in" href="index.html">About us &rarr;</a></p><h2>More from Meev'er</h2><div class="more"><a href="jazz-club.html">Jazz Club &rarr;</a><a href="school.html">Music School &rarr;</a><a href="festival.html">Jazz on the Edge Festival &rarr;</a></div>
-<a class="back" href="index.html">&larr; Back to home</a></section>
-</div>
-
+<section class="lp-hero"><img src="../img/lp/rehem-b.jpg" alt="HaRechem Venue" style="object-position:center 35%"><div class="in">
+<span class="k">A project of Meev'er</span><h1>HaRechem Venue</h1><div class="en">Alternative culture · Mitzpe Ramon</div><p class="lede">A home for alternative culture, creativity, and the human spirit, in the Artists' Quarter of Mitzpe Ramon.</p>
+<div class="cta-row"><a class="cta" data-conv="harechem_events" href="https://rehemvenue.com/" target="_blank" rel="noopener">All events &amp; tickets &rarr;</a></div></div></section>
+<div class="wrap"><div class="intro rv"><div><p class="big">What began as a small place in the Artists' Quarter became a temple of art and culture, and the home of the Mitzpe Ramon scene.</p><p>For more than a decade, HaRechem has been one of the Negev's key cultural hubs: over a hundred performances a year, parties, workshops, and Israel's finest artists.</p><p>Alongside the hall is HaBrach, the venue's bar and kitchen, celebrating ten years this year. Come for a drink and a bite, soak up the atmosphere, and get a taste of the Mitzpe Ramon vibe.</p></div><div class="stats"><div><b>100+</b><span>Performances a year</span></div><div><b>10+ years</b><span>Of culture in Mitzpe Ramon</span></div><div><b>Artists' Quarter</b><span>10/1 Har Boker St.</span></div><div><b>HaRechem × HaBrach</b><span>Stage, bar &amp; kitchen</span></div></div></div>
+<div class="split rv"><img src="../img/rehem-4.jpg" alt="HaRechem Venue" loading="lazy"><div class="tx"><span class="k2">On stage</span><h2>Music, stand-up, and everything in between</h2><ul class="feat"><li><b>Live shows</b> nearly every week: bands, solo acts, piano and voice, jazz, and world music.</li><li><b>Stand-up nights</b> and special performances.</li><li><b>Parties</b>, including the traditional New Year's party.</li><li>A stage of the <b>Jazz on the Edge Festival</b>, whose closing concert takes place here.</li></ul></div></div>
+<div class="split rv rev"><img src="../img/rehem-2.jpg" alt="HaRechem Venue" loading="lazy"><div class="tx"><span class="k2">Events &amp; workshops</span><h2>The full Mitzpe Ramon experience</h2><p>HaRechem hosts private events and runs cocktail and art workshops for groups. Food, drinks, culture, and art, in an atmosphere you won't find anywhere else.</p><p>Planning a special event? The HaRechem team would love to dream it up with you.</p></div></div>
+<div class="sec"><span class="k2">Gallery</span><h2>Nights at HaRechem</h2><div class="mosaic"><div class="rv w2 h2"><img src="../img/rehem-1.jpg" alt="HaRechem Venue" loading="lazy"></div><div class="rv "><img src="../img/rehem-3.jpg" alt="HaRechem Venue" loading="lazy"></div><div class="rv "><img src="../img/lp/rehem-c.jpg" alt="HaRechem Venue" loading="lazy"></div><div class="rv "><img src="../img/rehem-5.jpg" alt="HaRechem Venue" loading="lazy"></div><div class="rv "><img src="../img/rehem-7.jpg" alt="HaRechem Venue" loading="lazy"></div><div class="rv w2"><img src="../img/rehem-6.jpg" alt="HaRechem Venue" loading="lazy"></div><div class="rv w2"><img src="../img/lp/rehem-a.jpg" alt="HaRechem Venue" loading="lazy"></div></div></div>
+<div class="info rv"><div><div class="t">Address</div><div class="v">10/1 Har Boker St., Artists' Quarter, Mitzpe Ramon</div></div><div><div class="t">Events</div><div class="v">Updated on the HaRechem website</div></div><div><div class="t">Private events</div><div class="v">Workshops, groups, and tailored events</div></div></div></div>
+<section class="band"><img src="../img/gal-rehem-desert.jpg" alt="" loading="lazy"><div class="in rv"><h2>What's on this week?</h2><p>All upcoming shows, parties, and events, with tickets, on the HaRechem website.</p><div class="cta-row"><a class="cta" data-conv="harechem_events" href="https://rehemvenue.com/" target="_blank" rel="noopener">All events &amp; tickets &rarr;</a></div></div></section>
+<div class="org rv"><div class="box">Meev'er · Center for Arts &amp; Creativity is a registered Israeli nonprofit (no. 580666642) that runs the Mitzpe Ramon Jazz Club, the Internal Compass Music School, HaRechem Venue, and the Jazz on the Edge Festival. <a href="index.html">About us &rarr;</a></div></div>
+<div class="others"><h2>More from Meev&#39;er</h2><div class="ocards"><a class="rv" href="jazz-club.html"><img src="../img/icm-1.jpg" alt="Mitzpe Ramon Jazz Club" loading="lazy"><span>Mitzpe Ramon Jazz Club &rarr;</span></a><a class="rv" href="school.html"><img src="../img/school25-1.jpg" alt="Internal Compass Music School" loading="lazy"><span>Internal Compass Music School &rarr;</span></a><a class="rv" href="festival.html"><img src="../img/festival-stage.jpg" alt="Jazz on the Edge Festival" loading="lazy"><span>Jazz on the Edge Festival &rarr;</span></a></div></div>
 <footer>
   <div class="f-bot">
     <span>&copy; Meev&rsquo;er &ndash; Center for Arts and Creativity (R.A.) 580666642</span>
@@ -173,10 +213,9 @@ nav.open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 
 <script>document.querySelectorAll('nav ul a').forEach(a=>a.addEventListener('click',()=>{const n=a.closest('nav');n.classList.remove('open');n.querySelector('.menu-btn').setAttribute('aria-expanded','false')}))</script>
 <script>
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});})();
 window.dataLayer=window.dataLayer||[];
-document.querySelectorAll('a[data-conv]').forEach(function(a){a.addEventListener('click',function(){
-window.dataLayer.push({event:'outbound_cta',cta:a.getAttribute('data-conv'),page:location.pathname});
-if(typeof gtag==='function'){gtag('event','outbound_cta',{cta:a.getAttribute('data-conv'),transport_type:'beacon'})}});});
+document.querySelectorAll('a[data-conv]').forEach(function(a){a.addEventListener('click',function(){window.dataLayer.push({event:'outbound_cta',cta:a.getAttribute('data-conv'),page:location.pathname});if(typeof gtag==='function'){gtag('event','outbound_cta',{cta:a.getAttribute('data-conv'),transport_type:'beacon'})}});});
 </script>
 </body>
 </html>
