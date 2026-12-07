@@ -43,4 +43,52 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://meever.org/en/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://meever.org/privacy.html"/>
   </url>
+  <url>
+    <loc>https://meever.org/jazz-club.html</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://meever.org/jazz-club.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meever.org/en/jazz-club.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meever.org/jazz-club.html"/>
+  </url>
+  <url>
+    <loc>https://meever.org/en/jazz-club.html</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://meever.org/jazz-club.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meever.org/en/jazz-club.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meever.org/jazz-club.html"/>
+  </url>
+  <url>
+    <loc>https://meever.org/school.html</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://meever.org/school.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meever.org/en/school.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meever.org/school.html"/>
+  </url>
+  <url>
+    <loc>https://meever.org/en/school.html</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://meever.org/school.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meever.org/en/school.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meever.org/school.html"/>
+  </url>
+  <url>
+    <loc>https://meever.org/harechem.html</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://meever.org/harechem.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meever.org/en/harechem.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meever.org/harechem.html"/>
+  </url>
+  <url>
+    <loc>https://meever.org/en/harechem.html</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://meever.org/harechem.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meever.org/en/harechem.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meever.org/harechem.html"/>
+  </url>
+  <url>
+    <loc>https://meever.org/festival.html</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://meever.org/festival.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meever.org/en/festival.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meever.org/festival.html"/>
+  </url>
+  <url>
+    <loc>https://meever.org/en/festival.html</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://meever.org/festival.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meever.org/en/festival.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meever.org/festival.html"/>
+  </url>
 </urlset>
